@@ -1,0 +1,95 @@
+.header-area {
+  position: absolute;
+}
+
+.main-nav .nav {
+  display: flex;
+}
+
+.template-banner-art {
+  display: grid;
+  gap: 24px;
+}
+
+.template-banner-art .item img,
+.template-card-grid .item > img,
+.template-feature-grid .thumb > img,
+.discover-items .item img,
+.currently-market .item .left-image img {
+  border-radius: 20px;
+}
+
+.template-card-grid,
+.template-feature-grid {
+  display: grid;
+  gap: 30px;
+}
+
+.template-card-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.template-feature-grid {
+  grid-template-columns: repeat(4, minmax(240px, 1fr));
+}
+
+.template-feature-grid .thumb {
+  position: relative;
+}
+
+.template-feature-grid .author img,
+.currently-market .author img,
+.discover-items .author img,
+.top-seller .item img {
+  border-radius: 50%;
+  max-height: 50px;
+  max-width: 50px;
+}
+
+.currently-market .item .left-image img {
+  min-width: 195px;
+}
+
+.discover-items .item > .row > div > img {
+  width: 100%;
+}
+
+.top-seller .item {
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .template-banner-art {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 991px) {
+  .header-area {
+    position: relative;
+    background-color: #fff;
+  }
+
+  .main-banner,
+  .page-heading {
+    padding-top: 90px;
+  }
+
+  .template-card-grid,
+  .template-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .template-card-grid,
+  .template-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-nav .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
